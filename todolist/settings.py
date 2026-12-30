@@ -67,7 +67,7 @@ DATABASES = {
         'NAME': os.getenv('NAME', 'app_db'),
         'USER': os.getenv('USER', 'app_user'),
         'PASSWORD': os.getenv('PASSWORD', '1234'),
-        'HOST': os.getenv('HOST', 'mysql'),
+        'HOST': os.getenv('HOST', 'localhost'),
         'PORT': os.getenv('PORT', ''),
     }
 }
